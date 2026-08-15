@@ -98,27 +98,11 @@ body {
   overflow: hidden;
 }
 
-.action-btn::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: var(--grad-indigo-cyan);
-  opacity: 0;
-  transition: opacity 0.25s ease;
-  z-index: 0;
-}
-
 .action-btn:hover {
-  border-color: var(--border-hover);
-  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.15);
+  background-color: rgba(255, 255, 255, 0.08); /* Subtle white glass shade */
+  border-color: rgba(255, 255, 255, 0.25); /* Brightened white glass border */
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.06); /* Soft white glow shadow */
   transform: translateY(-2px);
-}
-
-.action-btn:active {
-  transform: translateY(0);
 }
 
 .btn-icon, .btn-content, .btn-arrow {
@@ -133,8 +117,8 @@ body {
   width: 38px;
   height: 38px;
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.03);
-  color: #6366f1;
+  background: rgba(255, 255, 255, 0.05);
+  color: #818cf8;
   margin-right: 12px;
   transition: all 0.25s ease;
 }
@@ -145,7 +129,7 @@ body {
 
 .action-btn:hover .btn-icon {
   background: var(--grad-indigo-cyan);
-  color: white;
+  color: white !important; /* Force white color to override individual button ID specificities */
   box-shadow: 0 0 10px rgba(99, 102, 241, 0.4);
 }
 

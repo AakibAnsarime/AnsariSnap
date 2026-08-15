@@ -101,7 +101,7 @@ function initCapture() {
   }
 
   // Save to window context for cleanup script
-  window.__sleekCaptureData = {
+  window.__AnsariSnapData = {
     originalScrollX,
     originalScrollY,
     originalOverflow,
@@ -133,8 +133,8 @@ function scrollPage(y, progress, hideSticky) {
   if (status) status.textContent = `Capturing... ${progress}%`;
   if (bar) bar.style.width = `${progress}%`;
 
-  if (hideSticky && window.__sleekCaptureData && window.__sleekCaptureData.stickyElements) {
-    window.__sleekCaptureData.stickyElements.forEach(item => {
+  if (hideSticky && window.__AnsariSnapData && window.__AnsariSnapData.stickyElements) {
+    window.__AnsariSnapData.stickyElements.forEach(item => {
       item.element.style.visibility = 'hidden';
     });
   }
@@ -152,8 +152,8 @@ function hideOverlay() {
 
 // Helper function: Cleanup page styling and elements
 function cleanupPage() {
-  if (window.__sleekCaptureData) {
-    const data = window.__sleekCaptureData;
+  if (window.__AnsariSnapData) {
+    const data = window.__AnsariSnapData;
     window.scrollTo(data.originalScrollX, data.originalScrollY);
     document.documentElement.style.overflow = data.originalOverflow;
     if (document.body) {
@@ -165,7 +165,7 @@ function cleanupPage() {
         item.element.style.visibility = item.originalVisibility;
       });
     }
-    delete window.__sleekCaptureData;
+    delete window.__AnsariSnapData;
   }
   
   const overlay = document.getElementById('sleek-capture-overlay');
