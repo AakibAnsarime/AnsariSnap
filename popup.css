@@ -1,15 +1,52 @@
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('fonts/outfit-300.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/outfit-400.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/outfit-500.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/outfit-600.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/outfit-700.woff2') format('woff2');
+}
+
 :root {
-  --bg-dark: #0b0f19;
-  --bg-card: rgba(17, 24, 39, 0.7);
-  --border-color: rgba(255, 255, 255, 0.08);
-  --border-hover: rgba(99, 102, 241, 0.4);
-  --text-primary: #f3f4f6;
-  --text-secondary: #9ca3af;
-  --primary-glow: rgba(99, 102, 241, 0.15);
-  --cyan-glow: rgba(6, 182, 212, 0.15);
+  --bg-dark: #F6FBFA;
+  --bg-card: #FFFFFF;
+  --border-color: #B8D4D1;
+  --border-hover: #0E9E90;
+  --text-primary: #091e21;
+  --text-secondary: #4a686b;
+  --brand-primary: #0E9E90;
+  --brand-light: #4DD9CC;
   
-  --grad-indigo-cyan: linear-gradient(135deg, #6366f1 0%, #06b6d4 100%);
-  --grad-cyan-indigo: linear-gradient(135deg, #06b6d4 0%, #6366f1 100%);
+  --grad-single-cyan: linear-gradient(135deg, #0E9E90 0%, #4DD9CC 100%);
+  --shadow-soft: 0 4px 12px rgba(14, 158, 144, 0.05);
+  --shadow-hover: 0 6px 18px rgba(14, 158, 144, 0.12);
 }
 
 * {
@@ -31,11 +68,8 @@ body {
   display: flex;
   flex-direction: column;
   gap: 16px;
-  background-image: 
-    radial-gradient(circle at 0% 0%, var(--primary-glow) 0%, transparent 40%),
-    radial-gradient(circle at 100% 100%, var(--cyan-glow) 0%, transparent 40%);
   border: 1px solid var(--border-color);
-  border-radius: 0px; /* Let Chrome default popup borders sit nicely */
+  border-radius: 0px;
 }
 
 /* Header */
@@ -62,14 +96,12 @@ body {
   font-size: 16px;
   font-weight: 700;
   letter-spacing: -0.025em;
-  background: var(--grad-indigo-cyan);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--brand-primary);
 }
 
 .brand-title span {
   font-weight: 400;
-  opacity: 0.9;
+  color: var(--brand-light);
 }
 
 /* Actions List */
@@ -85,8 +117,6 @@ body {
   width: 100%;
   padding: 12px;
   background-color: var(--bg-card);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border-color);
   border-radius: 12px;
   cursor: pointer;
@@ -96,12 +126,12 @@ body {
   outline: none;
   position: relative;
   overflow: hidden;
+  box-shadow: var(--shadow-soft);
 }
 
 .action-btn:hover {
-  background-color: rgba(255, 255, 255, 0.08); /* Subtle white glass shade */
-  border-color: rgba(255, 255, 255, 0.25); /* Brightened white glass border */
-  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.06); /* Soft white glow shadow */
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-hover);
   transform: translateY(-2px);
 }
 
@@ -117,20 +147,22 @@ body {
   width: 38px;
   height: 38px;
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.05);
-  color: #818cf8;
+  background: var(--bg-dark);
+  color: var(--brand-primary);
   margin-right: 12px;
   transition: all 0.25s ease;
+  border: 1px solid var(--border-color);
 }
 
 #btn-full-page .btn-icon {
-  color: #06b6d4;
+  color: var(--brand-light);
 }
 
 .action-btn:hover .btn-icon {
-  background: var(--grad-indigo-cyan);
-  color: white !important; /* Force white color to override individual button ID specificities */
-  box-shadow: 0 0 10px rgba(99, 102, 241, 0.4);
+  background: var(--grad-single-cyan);
+  color: white !important;
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 10px rgba(14, 158, 144, 0.2);
 }
 
 .btn-content {
@@ -149,14 +181,14 @@ body {
   display: block;
   font-size: 11px;
   color: var(--text-secondary);
-  font-weight: 300;
+  font-weight: 400;
 }
 
 .btn-arrow {
   color: var(--text-secondary);
   width: 16px;
   height: 16px;
-  opacity: 0.5;
+  opacity: 0.6;
   transition: all 0.25s ease;
   margin-left: 8px;
 }
@@ -164,11 +196,11 @@ body {
 .action-btn:hover .btn-arrow {
   opacity: 1;
   transform: translateX(4px);
-  color: #6366f1;
+  color: var(--brand-primary);
 }
 
 #btn-full-page:hover .btn-arrow {
-  color: #06b6d4;
+  color: var(--brand-light);
 }
 
 /* Footer Status */
@@ -184,14 +216,31 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--text-secondary);
-  opacity: 0.6;
+  font-weight: 500;
+  opacity: 0.8;
   transition: all 0.3s ease;
+  text-align: center;
 }
 
 .status-text.loading {
-  color: #06b6d4;
+  color: var(--brand-primary);
   opacity: 1;
   animation: pulse 1.5s infinite ease-in-out;
+}
+
+.status-text.error {
+  color: #e11d48 !important;
+  opacity: 1 !important;
+  font-weight: 600;
+  font-size: 10.5px;
+  animation: shake 0.4s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@keyframes shake {
+  10%, 90% { transform: translate3d(-1px, 0, 0); }
+  20%, 80% { transform: translate3d(2px, 0, 0); }
+  30%, 50%, 70% { transform: translate3d(-3px, 0, 0); }
+  40%, 60% { transform: translate3d(3px, 0, 0); }
 }
 
 @keyframes pulse {
