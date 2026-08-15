@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 23.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 1280 800" style="enable-background:new 0 0 1280 800;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#F6FBFA;}
+	.st1{fill:#091E21;}
+	.st2{font-family:'Arial-BoldMT';}
+	.st3{font-size:34px;}
+	.st4{fill:#4A686B;}
+	.st5{font-family:'ArialMT';}
+	.st6{font-size:16px;}
+	.st7{fill:#FFFFFF;stroke:#B8D4D1;}
+	.st8{fill:#F6FBFA;stroke:#B8D4D1;}
+	.st9{fill:#E24B4A;}
+	.st10{fill:#EF9F27;}
+	.st11{fill:#639922;}
+	.st12{font-size:11px;}
+	.st13{clip-path:url(#SVGID_2_);}
+	.st14{fill:#FFFFFF;}
+	.st15{fill:#B8D4D1;}
+	.st16{fill:#0E9E90;}
+	.st17{fill:#F6FBFA;stroke:#E3EFED;}
+	.st18{opacity:0.15;fill:#091E21;enable-background:new    ;}
+	.st19{fill:#D6E8E5;}
+	.st20{opacity:0.4;fill:#4DD9CC;enable-background:new    ;}
+	.st21{opacity:0.25;fill:#0E9E90;enable-background:new    ;}
+	.st22{fill:#E3EFED;}
+	.st23{fill:#EAF3F1;}
+	.st24{fill:none;stroke:#0E9E90;stroke-width:2;stroke-dasharray:5,5;}
+	.st25{opacity:6.000000e-02;fill:#0E9E90;enable-background:new    ;}
+	.st26{fill:#FFFFFF;stroke:#0E9E90;stroke-width:2.1564;}
+	.st27{font-size:13px;}
+	.st28{stroke:#FFFFFF;stroke-width:2;stroke-linecap:round;}
+	.st29{font-size:12px;}
+	.st30{font-size:9.5px;}
+	.st31{fill:#4DD9CC;}
+	.st32{font-size:9px;}
+	.st33{font-size:14px;}
+</style>
+<rect class="st0" width="1280" height="800"/>
+<text transform="matrix(1 0 0 1 400.041 70)" class="st1 st2 st3">Capture any page in one click</text>
+<text transform="matrix(1 0 0 1 453.3867 102)" class="st4 st5 st6">Visible area or full scrolling page — stitched instantly</text>
+<path class="st7" d="M190,120h900c5.5,0,10,4.5,10,10v540c0,5.5-4.5,10-10,10H190c-5.5,0-10-4.5-10-10V130
+	C180,124.5,184.5,120,190,120z"/>
+<path class="st8" d="M190,120h900c5.5,0,10,4.5,10,10v14c0,5.5-4.5,10-10,10H190c-5.5,0-10-4.5-10-10v-14
+	C180,124.5,184.5,120,190,120z"/>
+<circle class="st9" cx="204" cy="137" r="5"/>
+<circle class="st10" cx="222" cy="137" r="5"/>
+<circle class="st11" cx="240" cy="137" r="5"/>
+<path class="st7" d="M279,128h682c5,0,9,4,9,9l0,0c0,5-4,9-9,9H279c-5,0-9-4-9-9l0,0C270,132,274,128,279,128z"/>
+<text transform="matrix(1 0 0 1 290 141)" class="st4 st5 st12">example.com/dashboard</text>
+<g>
+	<defs>
+		<path id="SVGID_1_" d="M190,120h900c5.5,0,10,4.5,10,10v540c0,5.5-4.5,10-10,10H190c-5.5,0-10-4.5-10-10V130
+			C180,124.5,184.5,120,190,120z"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  style="overflow:visible;"/>
+	</clipPath>
+	<g class="st13">
+		<rect x="180" y="154" class="st14" width="920" height="526"/>
+		<path class="st0" d="M218,184h844c4.4,0,8,3.6,8,8v34c0,4.4-3.6,8-8,8H218c-4.4,0-8-3.6-8-8v-34C210,187.6,213.6,184,218,184z"/>
+		<path class="st15" d="M232,200h112c2.2,0,4,1.8,4,4v10c0,2.2-1.8,4-4,4H232c-2.2,0-4-1.8-4-4v-10C228,201.8,229.8,200,232,200z"/>
+		<path class="st16" d="M911,198h58c6.1,0,11,4.9,11,11l0,0c0,6.1-4.9,11-11,11h-58c-6.1,0-11-4.9-11-11l0,0
+			C900,202.9,904.9,198,911,198z"/>
+		<path class="st17" d="M220,254h250c5.5,0,10,4.5,10,10v120c0,5.5-4.5,10-10,10H220c-5.5,0-10-4.5-10-10V264
+			C210,258.5,214.5,254,220,254z"/>
+		<path class="st15" d="M233,274h84c1.7,0,3,1.3,3,3v6c0,1.7-1.3,3-3,3h-84c-1.7,0-3-1.3-3-3v-6C230,275.3,231.3,274,233,274z"/>
+		<path class="st18" d="M234,296h142c2.2,0,4,1.8,4,4v14c0,2.2-1.8,4-4,4H234c-2.2,0-4-1.8-4-4v-14C230,297.8,231.8,296,234,296z"/>
+		<path class="st19" d="M233,336h204c1.7,0,3,1.3,3,3v4c0,1.7-1.3,3-3,3H233c-1.7,0-3-1.3-3-3v-4C230,337.3,231.3,336,233,336z"/>
+		<path class="st19" d="M233,352h174c1.7,0,3,1.3,3,3v4c0,1.7-1.3,3-3,3H233c-1.7,0-3-1.3-3-3v-4C230,353.3,231.3,352,233,352z"/>
+		<path class="st17" d="M505,254h250c5.5,0,10,4.5,10,10v120c0,5.5-4.5,10-10,10H505c-5.5,0-10-4.5-10-10V264
+			C495,258.5,499.5,254,505,254z"/>
+		<path class="st15" d="M518,274h84c1.7,0,3,1.3,3,3v6c0,1.7-1.3,3-3,3h-84c-1.7,0-3-1.3-3-3v-6C515,275.3,516.3,274,518,274z"/>
+		<path class="st20" d="M519,296h142c2.2,0,4,1.8,4,4v14c0,2.2-1.8,4-4,4H519c-2.2,0-4-1.8-4-4v-14C515,297.8,516.8,296,519,296z"/>
+		<path class="st19" d="M518,336h204c1.7,0,3,1.3,3,3v4c0,1.7-1.3,3-3,3H518c-1.7,0-3-1.3-3-3v-4C515,337.3,516.3,336,518,336z"/>
+		<path class="st19" d="M518,352h174c1.7,0,3,1.3,3,3v4c0,1.7-1.3,3-3,3H518c-1.7,0-3-1.3-3-3v-4C515,353.3,516.3,352,518,352z"/>
+		<path class="st17" d="M790,254h270c5.5,0,10,4.5,10,10v120c0,5.5-4.5,10-10,10H790c-5.5,0-10-4.5-10-10V264
+			C780,258.5,784.5,254,790,254z"/>
+		<path class="st15" d="M803,274h84c1.7,0,3,1.3,3,3v6c0,1.7-1.3,3-3,3h-84c-1.7,0-3-1.3-3-3v-6C800,275.3,801.3,274,803,274z"/>
+		<path class="st21" d="M804,296h142c2.2,0,4,1.8,4,4v14c0,2.2-1.8,4-4,4H804c-2.2,0-4-1.8-4-4v-14C800,297.8,801.8,296,804,296z"/>
+		<path class="st19" d="M803,336h224c1.7,0,3,1.3,3,3v4c0,1.7-1.3,3-3,3H803c-1.7,0-3-1.3-3-3v-4C800,337.3,801.3,336,803,336z"/>
+		<path class="st19" d="M803,352h194c1.7,0,3,1.3,3,3v4c0,1.7-1.3,3-3,3H803c-1.7,0-3-1.3-3-3v-4C800,353.3,801.3,352,803,352z"/>
+		<path class="st17" d="M220,414h840c5.5,0,10,4.5,10,10v220c0,5.5-4.5,10-10,10H220c-5.5,0-10-4.5-10-10V424
+			C210,418.5,214.5,414,220,414z"/>
+		<path class="st15" d="M233,434h134c1.7,0,3,1.3,3,3v8c0,1.7-1.3,3-3,3H233c-1.7,0-3-1.3-3-3v-8C230,435.3,231.3,434,233,434z"/>
+		<rect x="230" y="470" class="st22" width="820" height="1"/>
+		<path class="st23" d="M233,490h814c1.7,0,3,1.3,3,3v10c0,1.7-1.3,3-3,3H233c-1.7,0-3-1.3-3-3v-10C230,491.3,231.3,490,233,490z"/>
+		<path class="st23" d="M233,516h814c1.7,0,3,1.3,3,3v10c0,1.7-1.3,3-3,3H233c-1.7,0-3-1.3-3-3v-10C230,517.3,231.3,516,233,516z"/>
+		<path class="st23" d="M233,542h814c1.7,0,3,1.3,3,3v10c0,1.7-1.3,3-3,3H233c-1.7,0-3-1.3-3-3v-10C230,543.3,231.3,542,233,542z"/>
+		<path class="st23" d="M233,568h594c1.7,0,3,1.3,3,3v10c0,1.7-1.3,3-3,3H233c-1.7,0-3-1.3-3-3v-10C230,569.3,231.3,568,233,568z"/>
+		<path class="st16" d="M236,604h118c3.3,0,6,2.7,6,6v18c0,3.3-2.7,6-6,6H236c-3.3,0-6-2.7-6-6v-18C230,606.7,232.7,604,236,604z"/>
+	</g>
+</g>
+<line class="st24" x1="957.3" y1="283" x2="1007.3" y2="137"/>
+<circle class="st16" cx="1007.3" cy="137" r="5"/>
+<g transform="translate(50, 300)">
+	<path class="st25" d="M816-12h168c8.8,0,16,7.2,16,16v188c0,8.8-7.2,16-16,16H816c-8.8,0-16-7.2-16-16V4C800-4.8,807.2-12,816-12z"
+		/>
+	<path class="st26" d="M812-16h168c8.8,0,16,8.3,16,18.6v218.6c0,10.3-7.2,18.6-16,18.6H812c-8.8,0-16-8.3-16-18.6V2.6
+		C796-7.7,803.2-16,812-16z"/>
+	<text transform="matrix(1 0 0 1 859.8787 18)" class="st16 st2 st27">AnsariSnap</text>
+	<polygon points="812,36 813,36 813,36 	"/>
+	<path class="st8" d="M824,40h144c6.6,0,12,5.4,12,12v48c0,6.6-5.4,12-12,12H824c-6.6,0-12-5.4-12-12V52C812,45.4,817.4,40,824,40z"
+		/>
+	<path class="st16" d="M834,56h22c4.4,0,8,3.6,8,8v22c0,4.4-3.6,8-8,8h-22c-4.4,0-8-3.6-8-8V64C826,59.6,829.6,56,834,56z"/>
+	<path class="st28" d="M838,68v14 M845,68v14 M852,68v14"/>
+	<text transform="matrix(1 0 0 1 876 72)" class="st1 st2 st29">Visible area</text>
+	<text transform="matrix(1 0 0 1 876 87)" class="st4 st5 st30">Capture the viewport</text>
+	<path class="st8" d="M824,124h144c6.6,0,12,5.4,12,12v48c0,6.6-5.4,12-12,12H824c-6.6,0-12-5.4-12-12v-48
+		C812,129.4,817.4,124,824,124z"/>
+	<path class="st31" d="M834,140h22c4.4,0,8,3.6,8,8v22c0,4.4-3.6,8-8,8h-22c-4.4,0-8-3.6-8-8v-22C826,143.6,829.6,140,834,140z"/>
+	<path class="st14" d="M840,150h10c1.1,0,2,0.9,2,2v14c0,1.1-0.9,2-2,2h-10c-1.1,0-2-0.9-2-2v-14C838,150.9,838.9,150,840,150z"/>
+	<text transform="matrix(1 0 0 1 876 156)" class="st1 st2 st29">Full page</text>
+	<text transform="matrix(1 0 0 1 876 171)" class="st4 st5 st30">Stitch entire page</text>
+</g>
+<g transform="translate(70, 550)">
+	<text transform="matrix(1 0 0 1 825.9102 -29.44)" class="st16 st2 st32">READY TO CAPTURE</text>
+</g>
+<text transform="matrix(1 0 0 1 457.5249 760)" class="st4 st5 st33">Download high-res PNGs or copy straight to your clipboard</text>
+</svg>
